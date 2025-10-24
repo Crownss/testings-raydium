@@ -1,0 +1,17 @@
+[package]
+name = "testings"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+solana-client = { version = "3.0.2" }
+solana-sdk = { version = "3.0.0" }
+tokio = { workspace = true }
+reqwest = { workspace = true }
+raydium-sdk = "0.1.2"
+bytemuck = { version = "1.24.0", features = ["derive"] }
+base64 = { workspace = true }
+rand ={ workspace = true }
+hex = {workspace = true}
